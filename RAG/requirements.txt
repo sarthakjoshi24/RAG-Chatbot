@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-classic
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langgraph
+langchain-core
+chromadb
+pypdf
+pandas
+matplotlib
+rank_bm25
+python-dotenv

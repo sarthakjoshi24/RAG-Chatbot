@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vector stores / generated data
+chroma_db_*/
+
+# Evaluation outputs
+results/
+
+# OS
+.DS_Store
